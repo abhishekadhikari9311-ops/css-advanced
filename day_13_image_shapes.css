@@ -1,0 +1,18 @@
+div.image-shapes{
+border: 2px solid red;
+width: 60%;
+height: 775px;
+margin: auto;
+}
+p.image-shapes{
+font-size: 30px;
+color: blue;
+width: 290px;
+text-align: center;
+border: 2px solid red;
+background-color: gray;
+
+}
+div.image-shapes img{
+clip-path: polygon(50% 0,100% 50%,50% 100%,0 50%)
+}

@@ -1,0 +1,26 @@
+div.animations{
+border: 2px solid red;
+width: 60%;
+height: 175px;
+}
+@keyframes myAnimation{
+    from{
+        background-color: red;
+        color: green;
+        width: 200%;
+    }
+    to{
+        background-color: purple;
+        color: blue;
+        width: 120%;
+    }
+}
+p.animations{
+font-size: 30px;
+color: blue;
+width: 290px;
+text-align: center;
+border: 2px solid red;
+background-color: gray;
+animation: myAnimation 5s ease-in 1s;
+}

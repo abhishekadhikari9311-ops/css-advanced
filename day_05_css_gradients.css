@@ -1,0 +1,5 @@
+div.gradients{
+    background-image: repeating-linear-gradient(red 40%,gray,green 80%);
+    width: 60%;
+    height: 150px;
+}

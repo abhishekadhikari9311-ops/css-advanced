@@ -1,0 +1,22 @@
+div.text-effects{
+border: 2px solid red;
+width: 60%;
+height: 105px;
+text-overflow: clip;
+white-space: wrap;
+overflow: hidden;
+word-wrap: break-word;
+writing-mode: vertical-rl;
+/* text-justify: newspaper; */
+}
+p.text-effects{
+font-size: 30px;
+color: blue;
+width: 50%;
+text-align: center;
+
+
+}
+div.text-effects:hover{
+    overflow: visible;
+}

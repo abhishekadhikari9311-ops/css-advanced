@@ -1,0 +1,12 @@
+div.multiple-backgrounds{
+    background-image:url("images/car.jpg"),url("images/cat.jpg") ;
+    border: 2px solid red;
+    background-position: right top,right bottom;
+    height: 595px;
+    background-repeat: no-repeat no-repeat;
+    background-size: 100% 100%;
+    width: 60%;
+    margin: auto;
+    background-origin: border-box;
+    background-clip: padding-box;
+}

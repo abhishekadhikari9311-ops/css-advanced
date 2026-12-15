@@ -1,0 +1,14 @@
+div.a2d-tansforms{
+ border: 2px solid red;
+width: 60%;
+height: 175px;
+}
+p.a2d-tansforms{
+font-size: 30px;
+color: blue;
+width: 50%;
+text-align: center;
+border: 2px solid red;
+background-color: gray;
+transform: skewX(20deg);
+}

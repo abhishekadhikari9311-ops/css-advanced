@@ -1,0 +1,20 @@
+div.transitions{
+border: 2px solid red;
+width: 60%;
+height: 175px;
+}
+p.transitions{
+font-size: 30px;
+color: blue;
+width: 290px;
+text-align: center;
+border: 2px solid red;
+background-color: gray;
+transition: width 3s ease-in-out 1s, background-color 3s ease-in-out 1s, color 3s ease-in-out 1s,transform 2s ease-in-out;
+}
+p.transitions:hover{
+    width: 2500%;
+    background-color: blue;
+    color: red;
+    transform: rotate(-45deg);
+}

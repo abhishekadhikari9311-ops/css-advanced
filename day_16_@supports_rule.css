@@ -1,0 +1,26 @@
+div.supports{
+border: 2px solid red;
+width: 60%;
+height: 475px;
+margin: auto;
+}
+div.supports .box{
+font-size: 30px;
+color: blue;
+width: 290px;
+height: initial;
+/* text-align: center; */
+border: 2px solid red;
+background-color: gray;
+}
+.item-1{
+
+}
+.item-2{
+
+}
+@supports(display: flex){
+div.supports{
+    display: flex;
+}
+}

@@ -1,0 +1,26 @@
+div.media-features-css{
+border: 2px solid red;
+width: 60%;
+height: 475px;
+margin: auto;
+}
+p.media-features-css{
+font-size: 30px;
+color: blue;
+width: 290px;
+height: initial;
+/* text-align: center; */
+border: 2px solid red;
+background-color: gray;
+}
+@media screen and (max-width:590px) and (min-width:490px) {
+    p.media-features-css{
+        font-size: 90px;
+color: red;
+/* width: 290px; */
+height: inherit;
+text-align: left;
+border: 2px dotted black;
+background-color: blue;
+    }
+}

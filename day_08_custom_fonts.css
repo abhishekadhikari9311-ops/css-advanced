@@ -1,0 +1,17 @@
+div.custom-fonts{
+   border: 2px solid red;
+width: 60%;
+height: 175px;
+}
+@font-face {
+   font-family: myFont;
+   src: url("fonts/Comic\ Roasting.otf");
+   font-weight: 300;
+}
+p.custom-fonts{
+font-size: 30px;
+color: blue;
+width: 50%;
+text-align: center;
+font-family: myFont;
+}

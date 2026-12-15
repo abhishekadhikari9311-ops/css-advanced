@@ -1,0 +1,23 @@
+div.a3d-transforms{
+ border: 2px solid red;
+width: 60%;
+height: 175px;
+}
+p.a3d-transforms1{
+font-size: 30px;
+color: blue;
+width: 50%;
+text-align: center;
+border: 2px solid red;
+background-color: gray;
+transform: perspective(50px) rotate(60deg);
+}
+p.a3d-transforms2{
+font-size: 30px;
+color: blue;
+width: 50%;
+text-align: center;
+border: 2px solid red;
+background-color: gray;
+transform: perspective(5000px) rotate(60deg);
+}

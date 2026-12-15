@@ -1,0 +1,20 @@
+div.colors{
+border: 5px solid black;
+height: auto;
+width: 60%;
+background-color: skyblue;
+}
+div.colors p:nth-child(1){
+height: 100px;
+background-color: transparent;
+}
+div.colors p:nth-child(2){
+    height: 100px;
+    color: green;
+    border: 5px solid currentColor;
+    font-size: 50px;
+}
+div.colors p:nth-child(3){
+    height: 100px;
+    background-color: inherit;
+}

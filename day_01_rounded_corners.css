@@ -11,6 +11,6 @@ div.rounded-borders h2{
     width: 60%;
     height: 40%;
     background-color: skyblue;
-    border-radius: 25px 45px;
+    border-radius: 45px/45px;
     margin-top: 125px;
 }

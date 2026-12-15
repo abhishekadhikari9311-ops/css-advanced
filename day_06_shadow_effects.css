@@ -1,0 +1,13 @@
+div.shadow-effects{
+border: 2px solid red;
+width: 60%;
+height: 175px;
+box-shadow: 45px 40px 25px gray;
+}
+p.shadow-effects{
+font-size: 30px;
+color: blue;
+width: 50%;
+text-align: center;
+text-shadow: 35px 25px 20px red,5px 10px 35px green;
+}
